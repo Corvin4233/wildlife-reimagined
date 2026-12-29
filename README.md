@@ -1,10 +1,22 @@
 # Wildlife Reimagined
 
+![Wildlife Reimagined cover — actual pack model renders](wildlife-cover.jpg)
+
 **A client-side animal overhaul for Minecraft Java 26.3.**
 
 Bring a little more life into the blocky wilderness. Wildlife Reimagined redesigns 42 animal and animal-like mob types with bespoke pixel textures, more detailed 3D models and species-specific movement. It preserves the Minecraft aesthetic while drawing inspiration from real wildlife and medieval fantasy.
 
-![Farm and woodland models — rendered from the actual pack assets](gallery-1-farm-and-woodland.jpg)
+**[Explore the full photo gallery — all 42 animals](GALLERY.md)** · **[Download the resource pack](https://github.com/Corvin4233/wildlife-reimagined/releases/tag/v1.0.1)**
+
+## Featured animals
+
+| [![Wolf](animals/wolf.jpg)](animals/wolf.jpg) | [![Fox](animals/fox.jpg)](animals/fox.jpg) | [![Horse](animals/horse.jpg)](animals/horse.jpg) |
+|:---:|:---:|:---:|
+| **Wolf** | **Fox** | **Horse** |
+| [![Bee](animals/bee.jpg)](animals/bee.jpg) | [![Parrot](animals/parrot.jpg)](animals/parrot.jpg) | [![Sniffer](animals/sniffer.jpg)](animals/sniffer.jpg) |
+| **Bee** | **Parrot** | **Sniffer** |
+
+All six images are renders of actual models from the resource pack. [View every animal and the real in-game photos](GALLERY.md).
 
 ## Download
 
@@ -28,9 +40,7 @@ Open the repository’s **Releases** section and download `Wildlife_Reimagined_v
 - New broad, natural-looking cow markings and Paint/Pinto-inspired horse markings in v1.0.1.
 - Keeps blocks, items, GUI, villagers, illagers and other unrelated mobs untouched.
 
-![Wildlife and insects — model previews](gallery-2-wildlife.jpg)
-
-![Aquatic and fantasy creatures — model previews](gallery-3-aquatic-and-fantasy.jpg)
+[Farm and woodland overview](gallery-1-farm-and-woodland.jpg) · [Wildlife and insects overview](gallery-2-wildlife.jpg) · [Aquatic and fantasy overview](gallery-3-aquatic-and-fantasy.jpg)
 
 ## All 42 included animal types
 
