@@ -1,14 +1,22 @@
-# Wildlife Reimagined
+# Wildlife Reimagined · Minecraft Java Resource Pack
 
-![Wildlife Reimagined cover — actual pack model renders](wildlife-cover.jpg)
+![Wildlife Reimagined — a collection of actual animal models](wildlife-cover.jpg)
 
-**A client-side animal overhaul for Minecraft Java 26.3.**
+### A little more life in the world you love.
 
-Bring a little more life into the blocky wilderness. Wildlife Reimagined redesigns 42 animal and animal-like mob types with bespoke pixel textures, more detailed 3D models and species-specific movement. It preserves the Minecraft aesthetic while drawing inspiration from real wildlife and medieval fantasy.
+A wolf with a thick winter coat. A curious fox with a bushy tail. A herd of horses with their own markings. Minecraft's wildlife has always been part of the magic of exploring, building and coming home to your farm. Wildlife Reimagined gives these everyday encounters a little more character, while keeping the familiar blocky style.
 
-**[Explore the full photo gallery — all 42 animals](GALLERY.md)** · **[Download the resource pack](https://github.com/Corvin4233/wildlife-reimagined/releases/tag/v1.0.1)**
+**42 animals · 32 young animal models · Minecraft Java 26.3 · Free to play**
 
-## Featured animals
+[![Download Wildlife Reimagined v1.0.2 – ZIP](download-v1.0.2.png)](https://github.com/Corvin4233/wildlife-reimagined/releases/download/v1.0.2/Wildlife_Reimagined_v1.0.2.zip)
+
+[Download ZIP directly](https://github.com/Corvin4233/wildlife-reimagined/releases/download/v1.0.2/Wildlife_Reimagined_v1.0.2.zip) · [Explore all 42 animals](GALLERY.md) · [Suggest an improvement](https://github.com/Corvin4233/wildlife-reimagined/issues)
+
+*Created with ChatGPT, guided and play-tested by a Minecraft player. [More about the project](#how-it-was-made).*
+
+---
+
+## Meet the animals
 
 | [![Wolf](animals/wolf.jpg)](animals/wolf.jpg) | [![Fox](animals/fox.jpg)](animals/fox.jpg) | [![Horse](animals/horse.jpg)](animals/horse.jpg) |
 |:---:|:---:|:---:|
@@ -16,31 +24,28 @@ Bring a little more life into the blocky wilderness. Wildlife Reimagined redesig
 | [![Bee](animals/bee.jpg)](animals/bee.jpg) | [![Parrot](animals/parrot.jpg)](animals/parrot.jpg) | [![Sniffer](animals/sniffer.jpg)](animals/sniffer.jpg) |
 | **Bee** | **Parrot** | **Sniffer** |
 
-All six images are renders of actual models from the resource pack. [View every animal and the real in-game photos](GALLERY.md).
+All six images are model renders from the pack (textures unchanged in v1.0.2). [View every animal and the real in-game photos](GALLERY.md).
 
-## Download
+## What you'll notice
 
-Open the repository’s **Releases** section and download `Wildlife_Reimagined_v1.0.1.zip`. Keep the ZIP intact. No additional downloads are bundled with this resource pack.
+- **A more natural wilderness.** Wolves, foxes, cats and other furry animals have detailed coats, ears, paws and tails.
+- **A farm full of individuals.** Cows and horses have broad natural markings; many animals have distinct coat variations. Young animals get their own models too.
+- **More movement.** Extra animations bring tails, feathers, ears, breathing and other species-specific details to life.
+- **Still Minecraft.** Just animals and their related layers change. Blocks, items, menus and unrelated mobs stay as they are.
 
-| | |
-|---|---|
-| Version | v1.0.1 |
-| Minecraft Java | 26.3 |
-| Loader | Fabric (tested) |
-| Required | Entity Model Features (EMF), Entity Texture Features (ETF) |
-| Server | Client-side only; no server-side mod required |
-| Shader support | Separate from the resource pack; see test limitations |
+![Foxes in actual Minecraft gameplay](ingame-fox.png)
 
-## Features
+*Actual in-game screenshot from v1.0.1. Default environment textures, shaders disabled; foxes are unchanged in v1.0.2.*
 
-- 42 redesigned animals, including four undead mounts/animal variants, plus 32 baby model types.
-- Species-specific geometry: fur, layered feathers, articulated wings, horns, tails, fins and shells.
-- Natural coat variations using ETF, with stable individual texture assignments.
-- Original supplementary EMF animations for breathing, ears, tails, limbs and other available species-specific states. Native movement and gameplay logic remain intact.
-- New broad, natural-looking cow markings and Paint/Pinto-inspired horse markings in v1.0.1.
-- Keeps blocks, items, GUI, villagers, illagers and other unrelated mobs untouched.
+[Farm and woodland](gallery-1-farm-and-woodland.jpg) · [Wildlife and insects](gallery-2-wildlife.jpg) · [Aquatic and fantasy animals](gallery-3-aquatic-and-fantasy.jpg)
 
-[Farm and woodland overview](gallery-1-farm-and-woodland.jpg) · [Wildlife and insects overview](gallery-2-wildlife.jpg) · [Aquatic and fantasy overview](gallery-3-aquatic-and-fantasy.jpg)
+## Get Wildlife Reimagined
+
+**[⬇ Download Wildlife Reimagined v1.0.2 (ZIP)](https://github.com/Corvin4233/wildlife-reimagined/releases/download/v1.0.2/Wildlife_Reimagined_v1.0.2.zip)**
+
+For **Minecraft Java 26.3**, tested with Fabric. Requires EMF and ETF; no additional animation pack or shader is required. Keep the ZIP intact. [Installation steps](#installation) · [All releases](https://github.com/Corvin4233/wildlife-reimagined/releases)
+
+**New in v1.0.2:** More reliable saddle and zombie horse tail geometry, restored panda chewing animations and cleaned-up ocelot animation conditions. The large natural coat markings are unchanged. [Release notes](https://github.com/Corvin4233/wildlife-reimagined/releases/tag/v1.0.2).
 
 ## All 42 included animal types
 
@@ -64,8 +69,6 @@ Open the repository’s **Releases** section and download `Wildlife_Reimagined_v
 
 The gallery above contains studio renders of the pack's models, not screenshots. The following images were captured in an actual Minecraft Java 26.3 test client with EMF/ETF and Wildlife Reimagined only, with default Minecraft environment textures and shaders disabled. The screenshots depict the released v1.0.1 assets.
 
-![Foxes in game](ingame-fox.png)
-
 [Chickens](ingame-chickens.png) · [Bees](ingame-bees.png) · [Parrots](ingame-parrots.png) · [Glow squid](ingame-glow-squid.png) · [Sniffers](ingame-sniffers.png) · [v1.0.1 in-game farm animal test montage](ingame-v1.0.1.jpg)
 
 ## Installation
@@ -78,26 +81,23 @@ The gallery above contains studio renders of the pack's models, not screenshots.
 
 No additional animation pack or shader is required. No game files, dependency mods, shader packs, music or other resource packs are redistributed here.
 
-## Testing and limitations
+## Tested with care
 
-The v1.0 release was tested in a native Minecraft Java 26.3 Fabric client in two resource-pack configurations: all 42 animal categories, 140 observed specimen states per setup, no reported model/animation audit errors in those runs. The v1.0.1 update changes 12 texture files and the display version, leaving all other 1,123 ZIP entries byte-for-byte identical. The follow-up native test covered 70 horse coat/marking/age combinations and six cow biome/age states, with zero EMF animation exceptions or audit findings.
+Version 1.0.2 was checked in an actual Minecraft Java 26.3 client: all 42 animal groups and 32 juvenile types, 140 observed regression test states, with no reported EMF animation or model audit errors. Targeted checks also confirmed the Panda animation and the three saddle fixes. All existing textures are unchanged.
 
-An additional clean-client v1.0.1 test with only the required Fabric dependencies and Wildlife active covered eight animal types and 30 observed states; 11 in-game screenshots were captured with no reported animation/model audit errors.
+Iris, Sodium and Distant Horizons were also installed together in a targeted test with shaders disabled. Photon Ultra on dedicated GPU hardware and external multiplayer servers still need separate testing. No gameplay logic or hitboxes are changed.
 
-Not every possible behaviour or mod combination has been tested. The software OpenGL test renderer could not compile Photon Ultra, so shader compatibility and performance are not guaranteed. External multiplayer servers and newer Minecraft versions have not been independently verified. This pack does not change entity AI, hitboxes or server data.
+[Full animal list](ANIMALS.md) · [Compatibility and troubleshooting](COMPATIBILITY.md) · [Changelog](CHANGELOG.md)
 
-- [Complete animal coverage](ANIMALS.md)
-- [Compatibility and troubleshooting](COMPATIBILITY.md)
-- [Release history](CHANGELOG.md)
-- [Credits and AI disclosure](CREDITS.md)
-
-## AI disclosure
+## How it was made
 
 This project was **primarily created with generative AI (ChatGPT)**. The project owner directed the concept, selected the visual style, reviewed previews, requested revisions and tested the resource pack in their game. AI produced the procedural pixel-art/texture generator, model and animation definitions, testing tools and documentation. The images marked “model previews” are renders of the actual generated model files, not imagined gameplay. In-game examples are genuine screenshots.
 
-## Usage and feedback
+## Help shape the next update
 
-The pack is free to download and use for personal, non-commercial Minecraft gameplay. See [Usage terms](USAGE.md). Suggestions and bug reports are welcome through the repository's Issues tracker. Tell us what animal, version and behaviour you would like to improve; please keep reports respectful.
+Wildlife Reimagined is a free project for personal, non-commercial gameplay. Found a strange animation? Want a new coat pattern? Have an idea for an animal detail? I'd love to hear it. Please include the animal, Minecraft version and a screenshot if helpful.
+
+**[Leave feedback or report a bug](https://github.com/Corvin4233/wildlife-reimagined/issues)** · [Usage terms](USAGE.md) · [Credits](CREDITS.md)
 
 ## Contact
 

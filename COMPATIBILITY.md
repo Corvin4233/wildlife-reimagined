@@ -7,7 +7,7 @@ No additional resource pack or shader is required. Place Wildlife above any othe
 
 No OptiFine/OptiFabric alongside EMF. Shared horse armour textures remain supplied by the underlying resource pack/game; Wildlife adds its own relevant models and saddle textures.
 
-The original full native tests used an isolated integrated server and software OpenGL. Photon Ultra failed to compile on that test graphics driver, not on an entity model; no shader/FPS guarantee is made. Multiplayer compatibility follows the client-only architecture, but an external server was not independently tested. Servers that override or enforce packs can change the result. Versions after Java 26.3 are not declared supported without further verification.
+The v1.0.2 full native regression covered all 42 animal types and 32 juvenile model types in 140 observed states. A targeted test used Iris 1.12.3, Sodium 0.9.4 and Distant Horizons 3.5.0 together with shaders disabled. The original full native tests used an isolated integrated server and software OpenGL. Photon Ultra failed to compile on that test graphics driver, not on an entity model; no shader/FPS guarantee is made. Multiplayer compatibility follows the client-only architecture, but an external server was not independently tested. Servers that override or enforce packs can change the result. Versions after Java 26.3 are not declared supported without further verification.
 
 ### Troubleshooting
 - Check that the ZIP is activated above other animal packs and EMF/ETF are installed.

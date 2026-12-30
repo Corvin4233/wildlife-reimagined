@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.0.2
+
+- Separated six overlapping saddle strap surfaces on horse, donkey and mule models and two on the adult zombie horse tail.
+- Restored supplementary chewing on adult and juvenile pandas when sitting.
+- Removed unreachable sitting conditions in adult and juvenile ocelot animations.
+- All 777 PNG textures, 231 property files and UV coordinates remain identical to v1.0.1. The larger cow and horse coat markings are retained.
+- Native regression: 42 animal types, 32 juvenile model types, 140 observed states, no reported EMF animation/model audit errors. Separate targeted and graphics-mod tests also completed, with shaders disabled for the latter. No dedicated-GPU FPS or external multiplayer guarantee.
+
 ## v1.0.1 — 2026-12-29
 
 - Replaced the temperate cow's small spots with large natural markings, including all three stable adult and calf variants.

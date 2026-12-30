@@ -1,8 +1,8 @@
 # Wildlife Reimagined — Animal gallery
 
-[← Project home](README.md) · [Download v1.0.1](https://github.com/Corvin4233/wildlife-reimagined/releases/tag/v1.0.1)
+[← Project home](README.md) · [Download v1.0.2 ZIP](https://github.com/Corvin4233/wildlife-reimagined/releases/download/v1.0.2/Wildlife_Reimagined_v1.0.2.zip)
 
-Explore all 42 animal types. Every image below is a studio render of an actual model and texture from the resource pack, not an in-game screenshot. Select a photo to open it at full size.
+Explore all 42 animal types. The first three sections showcase studio renders of actual v1.0.1 pack models; v1.0.2 preserves all textures and makes targeted model and animation fixes. The separate in-game section below contains genuine screenshots. Select a photo to open it at full size.
 
 ## Farm & woodland
 
@@ -69,6 +69,8 @@ Explore all 42 animal types. Every image below is a studio render of an actual m
 ![Horse patterns](gallery-7-horse-patterns.jpg)
 
 ## Actual in-game screenshots
+
+Captured in the Minecraft Java 26.3 test client using v1.0.1 with EMF/ETF, default environment textures and shaders disabled.
 
 ![fox in Minecraft](ingame-fox.png)
 
